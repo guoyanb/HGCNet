@@ -1,3 +1,3 @@
-Heterogeneous graph-gated convolutional networks for inferring complex disease-associated circular ribonucleic acids via cross-view graph contrastive learning
+Heterogeneous topology and semantic representation with graph contrastive learning for inferring disease-associated circular RNA
 
 The code is coming soon.
