@@ -9,7 +9,6 @@ from GATCL import HGCNet
 from utils import *
 import matplotlib.pyplot as plt
 from torch_optimizer import RAdam
-
 # 参数设置
 parser = argparse.ArgumentParser()
 parser.add_argument('--seed', type=int, default=2024, help='Random seed.')
