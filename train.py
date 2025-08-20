@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 import torch
 import torch.nn.functional as F
-from GATCL import HGCNet
+from utils_model import *
 from utils import *
 import matplotlib.pyplot as plt
 from torch_optimizer import RAdam
